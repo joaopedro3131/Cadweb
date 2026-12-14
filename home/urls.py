@@ -3,4 +3,8 @@ from . import views
 
 urlpatterns = [
     path('', views.index, name="index"),
+    path('categoria/', views.categoria, name="categoria"),
+    path('categoria/form/', views.form_categoria, name="form_categoria"),
+    path('categoria/novo/', views.nova_categoria, name='nova_categoria'),
+    path('categoria/editar/<int:id>/', views.editar_categoria, name='editar_categoria'),
 ]

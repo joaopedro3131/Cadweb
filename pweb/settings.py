@@ -65,7 +65,7 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
-                 # meu context processor
+# meu context processor
                 'utils.context_processors.data_atual',
             ],
         },
@@ -79,11 +79,9 @@ WSGI_APPLICATION = 'pweb.wsgi.application'
 # https://docs.djangoproject.com/en/4.2/ref/settings/#databases
 
 DATABASES = {
-   'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
-    }
+    'default': dj_database_url.parse("postgresql://neondb_owner:npg_JmPHnDg1N0cZ@ep-holy-snow-b6rjsceg-pooler.c-2.sa-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require")
 }
+
 
 
 
